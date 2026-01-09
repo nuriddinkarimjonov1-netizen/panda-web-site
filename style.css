@@ -1,0 +1,594 @@
+nav{
+    display: flex;
+    align-items: center;
+    
+}
+body{
+    font-family: sans-serif;
+}
+
+nav{
+    width: 1300px;
+    height: 100px;
+    padding-top: 50px;
+    color: white;
+    margin-left: 300px;
+}
+
+header{
+    background-image: url(./image\ 1.png);
+    background-size: cover;
+    height: 1500px;
+}
+
+nav ul{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    font-size: 20px;
+    margin-right: 300px;
+    margin-left: 100px;
+    list-style: none;
+}
+
+nav i{
+    font-size: 30px;
+}
+
+.bar{
+    color: white;
+    margin-left: 300px;
+    margin-right: 70px;
+}
+.bar h1{
+    font-size: 80px;
+    width: 700px;
+}
+
+.bar p{
+    font-size: 40px;
+}
+
+.bar1{
+    background-color: white;
+    width: 250px;
+    margin-left: 1300px;
+}
+
+.main1{
+    display: flex;
+    align-items: center;
+    height: 500PX;
+    margin-top: 880px;
+    background: linear-gradient(to bottom, #010101, #5224B5);
+}
+
+
+
+.btn1{
+    width: 250px;
+    color: white;
+    font-size: 20px;
+    border: none;
+    height: 70px;
+    background-color: #FE8235;
+    margin-right: 15px;
+}
+
+.btn2{
+    width: 250px;
+    background: none;
+    height: 70px;
+    font-size: 20px;
+    color: #FE8235;
+    border: 2px solid #FE8235;
+}
+
+.logotiplar{
+    height: 250px;
+    background-color: #7FFA8A;
+    align-items: center;
+    display: flex;
+    text-align: center;
+    justify-content: space-around;
+}
+
+.yozuvlar{
+    margin-left: 140px;
+    padding-top: 150px;
+    color: white;
+}
+
+.yozuvlar h1{
+    width: 550px;
+    height: 115px;
+    font-size: 45px;
+}
+
+.pilar{
+    width: 860px;
+    height: 420px;
+    font-size: 32px;
+}
+
+.sekshn2{
+    background-color: #0A0A0A;
+}
+
+.cards .card1{
+    width: 360px;
+    height: 260px;
+    margin-right: 40px;
+    margin-bottom: 30px;
+    background-color: #FE8235;
+}
+
+.card{
+    width: 360px;
+    margin-right: 40px;
+    height: 260px;
+    margin-bottom: 30px;
+    background-color: #5224B5;
+}
+
+
+.cards{
+    display: flex;
+}
+
+.cardlar1 p{
+    font-size: 25px;
+    width: 300px;
+    align-items: center;
+    text-align: center;
+    padding-left: 20px;
+    margin-top: 30px;
+    color: white;
+    justify-content: center;
+}
+
+.cardlar2 p{
+    font-size: 25px;
+    width: 300px;
+    align-items: center;
+    text-align: center;
+    padding-left: 20px;
+    margin-top: 30px;
+    justify-content: center;
+    color: white;
+}
+
+.cardlar3 p{
+    font-size: 25px;
+    width: 300px;
+    align-items: center;
+    text-align: center;
+    padding-left: 20px;
+    margin-top: 30px;
+    color: white;
+    justify-content: center;
+}
+
+.cardlar1 img{
+    margin-left: 150px;
+    margin-top: 50px;
+}
+
+.cardlar2 img{
+    margin-left: 150px;
+    margin-top: 50px;
+}
+
+.cardlar3 img{
+    margin-left: 150px;
+    margin-top: 50px;
+}
+
+.sekshn3{
+    background-color: #010101;
+    margin-top: none;
+}
+.paqr h1{
+    color: white;
+    margin-left: 350px;
+
+}
+
+.paqr{
+    padding-top: 150px;
+}
+
+.cards{
+    margin-left: 350px;
+}
+
+.it{
+    width: 720px;
+    font-size: 48px;
+    height: 115px;
+    margin-left: 140px;
+}
+
+.razvetka{
+    color: white;
+    padding-top: 150px;
+    padding-left: 210px;
+    background-color: #010101;
+}
+
+.qol{
+    display: flex;
+    margin-left: 150px;
+}
+
+.barmoq1{
+    width: 400px;
+    font-size: 36px;
+    margin-right: 100px;
+    height: 230px;
+}
+
+.barmoq2{
+    width: 600px;
+    font-size: 32px;
+    height: 495px;
+}
+
+
+.lavash1{
+    width: 90px;
+    margin-right: 25px;
+    height: 65px;
+    border: none;
+    color: black;
+    background-color: #7FFA8A;
+}
+
+.lavash2{
+    width: 92px;
+    color: white;
+    margin-right: 25px;
+    border: none;
+    height: 65px;
+    background-color: #252525;
+}
+.lavash3{
+    width: 115px;
+    color: white;
+    margin-right: 25px;
+    border: none;
+    height: 65px;
+    background-color: #252525;
+}
+
+.lavash4{
+    width: 220px;
+    height: 65px;
+    margin-right: 25px;
+    color: white;
+    border: none;
+    background-color: #252525;
+}
+
+.lavash5{
+    width: 142px;
+    border: none    ;
+    color: white;
+    margin-right: 25px;
+    height: 65px;
+    background-color: #252525;
+    margin-right: 400px;
+}
+
+.chraq{
+    margin-left: 300px;
+    padding-bottom: 300px;
+}
+
+.chraq img{
+    width: 32px;
+    height: 32px;
+    background-color: #252525;
+    color: black;
+}
+
+.lampchka{
+    padding-top: 100px;
+}
+
+.sekshn5{
+    background-color: #010101;
+}
+
+.tuvak{
+    display: flex;
+    margin-left: 300px;
+}
+
+.gul1{
+    margin-right: 50px;
+}
+
+.gul2{
+    margin-right: 50px;
+}
+
+.gul{
+    background-color: #5224B5;
+    color: white;
+    margin-bottom: 40px;
+}
+
+.gul h1{
+    margin-left: 15px;
+}
+
+
+.gul3{
+    margin-right: 50px;
+}
+
+.gul h3{
+    margin-left: 15px;
+    padding-bottom: 15px;
+}
+
+.iq{
+    margin-bottom: 70px;
+    margin-left: 15px;
+
+}
+
+h3{
+    display: flex;
+    align-items: center;
+    text-align: center;
+}
+
+.gul h3 img{
+    margin-right: 15px;
+}
+
+.archa{
+    display: flex;
+    margin-left: 300px;
+}
+
+.shox1{
+    width: 360px;
+    height: 260px;
+    background-color: #5224B5;
+    color: white;
+    padding: 15px;
+    font-size: 24px;
+    margin-right: 70px;
+    margin-bottom: 700px;
+}
+
+.shox2{
+    width: 360px;
+    height: 260px;
+    background-color: #5224B5;
+    color: white;
+    padding: 15px;
+    margin-bottom: 30px;
+    font-size: 24px;
+    margin-right: 70px;
+}
+
+.shox3{
+    width: 360px;
+    margin-top: 100px;
+    margin-bottom: 500px;
+    height: 260px;
+    background-color: #5224B5;
+    color: white;
+    padding: 15px;
+    font-size: 24px;
+    margin-right: 70px;
+}
+
+.shox4{
+    width: 360px;
+    margin-bottom: 30px;
+    height: 260px;
+    background-color: #5224B5;
+    color: white;
+    margin-right: 70px;
+    padding: 15px;
+    font-size: 24px;
+}
+
+.shox5{
+    width: 360px;
+    margin-top: 200px;
+    margin-bottom: 300px;
+    height: 260px;
+    background-color: #5224B5;
+    color: white;
+    padding: 15px;
+    font-size: 24px;
+    margin-right: 70px;
+}
+
+.shox6{
+    width: 360px;
+    margin-right: 70px;
+    height: 260px;
+    margin-bottom: 30px;
+    background-color: #5224B5;
+    color: white;
+    padding: 15px;
+    font-size: 24px;
+}
+
+.karopka1{
+    margin-top: 150px;
+}
+.karopka2{
+    margin-top: 150px;
+}
+.karopka3{
+    margin-top: 150px;
+}
+
+.sachq{
+    background-color: #1A1919;
+    padding-top: 150px;
+}
+
+.romol h1{
+    font-size: 48px;
+    color: white;
+    margin-left: 140px;
+}
+
+.tent1{
+    font-size: 32px;
+    color: white;
+    margin-left: 140px;
+}
+
+.ten2{
+    font-size: 32px;
+    margin-left: 140px;
+    color: white;
+}
+
+.paypaq{
+    background-color: #010101;
+}
+
+.olma{
+    margin-left: 400px;
+    margin-top: 70px;
+    margin-bottom: 200px;
+}
+
+.paypaq h1{
+    color: white;
+    font-size: 48px;
+    text-align: center;
+}
+
+.paypaq input{
+    width: 465px;
+    height: 60px;
+    background-color: #010101;
+    color: white;
+    align-items: center;
+    border: 2px solid #FE8235;
+    padding: 10px;
+    font-size: 20px;
+    outline: none;
+    margin-right: 40px;
+}
+
+
+
+.chehol{
+    width: 180px;
+    background-color: #FE8235;
+    height: 80px;
+    font-family: sans-serif;
+    font-size: 18px;
+    color: white;
+}
+
+.box{
+    width: 1900px;
+    height: 590px;
+    position: relative;
+    background-color: #7FFA8A;
+}
+
+.box .sim{
+    margin-left: 440px;
+    width: 960px;
+    position: relative;
+    height: 960px;
+    bottom: 300px;
+}
+
+.rasmun img{
+    margin-left: 300px;
+    margin-top: 100px;
+}
+.futr{
+    display: flex;
+    align-items: center;
+    padding-left: 200px;
+    padding-top: 100px;
+    color: white;
+    background-color: #5224B5;
+}
+
+.palahta{
+    display: flex;
+    
+}
+
+.palahta li{
+    list-style: none;
+    justify-content: space-around;
+    font-size: 25px;
+}
+
+.tuqum{
+    font-size: 25px;
+    margin-right: 100px;
+}
+
+.ul1{
+    margin-right: 100px;
+}
+
+.ul2{
+    margin-right: 100px;
+}
+
+.ul3{
+    margin-right: 100px;
+}
+
+.palahta li{
+    margin-bottom: 15px;
+}
+
+.palahta img{
+    margin-right: 15px;
+}
+
+.patinka1{
+    width: 500px;
+    position: relative;
+    top: 120px;
+    left: 350px;
+}
+
+.patinka2{
+    width: 500px;
+    position: relative;
+    top: 215px;
+    left: 300px;
+}
+
+.patinka3{
+    width: 30px;
+    top: 850px;
+    left: 400px;
+    position: relative;
+}
+.patinka4{
+    position: relative;
+    width: 350px;
+    top: 1030px;
+    right: 200px;
+}
+
+.patinka5{
+    position: relative;
+    width: 350px;
+    top: 1120px;
+    right: 1000px;
+}
